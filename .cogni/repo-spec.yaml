@@ -77,7 +77,7 @@ operator_wallet:
   address: "0x5349b686476e1c12E1449b325Ec348e9E75f654a"
 
 payments:
-  status: pending_activation
+  status: active
 
 # Token distributions — activate after verifying DAO-controlled minted inventory.
 distributions:
@@ -103,3 +103,14 @@ gates:
   - type: ai-rule
     with:
       rule_file: repo-goal-alignment.yaml
+
+payments_in:
+  credits_topup:
+    provider: cogni-usdc-backend-v1
+    receiving_address: "0x1048682B991ae95fafb7d271E47b32334B7a25D6"
+    allowed_chains:
+      - Base
+    allowed_tokens:
+      - USDC
+    markup_factor: 1.10803324099723
+    revenue_share: 0
