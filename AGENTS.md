@@ -1,10 +1,9 @@
 # AGENTS.md — Cogni bootstrap floor
 
-The complete session agent-contract, including the exact response format and all
-communication semantics, lives in this node's cognition bundle (`## The agent-contract`),
-served from `/api/v1/cognition`. Follow that loaded contract for normal work. This file
-owns bootstrap, local execution safety, and recovery only; it does not define a second
-response format.
+The complete session agent-contract lives in this node's cognition bundle, served from
+`/api/v1/cognition`. Follow that loaded contract for normal work. This file owns
+bootstrap, local execution safety, and recovery only; it does not define a second
+operating contract.
 
 ## Native delivery
 
