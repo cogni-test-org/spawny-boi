@@ -12,6 +12,10 @@ metadata:
 containers:
   app:
     image: .
+    variables:
+      DB_POOL_MAX: "1"
+      DB_SERVICE_POOL_MAX: "2"
+      DB_READ_POOL_MAX: "1"
     resources:
       requests:
         cpu: "2"
