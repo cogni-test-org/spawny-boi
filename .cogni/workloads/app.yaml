@@ -12,6 +12,8 @@ metadata:
 containers:
   app:
     image: .
+    variables:
+      DB_POOL_MAX: "33"
     resources:
       requests:
         cpu: "2"
